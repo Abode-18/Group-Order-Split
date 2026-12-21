@@ -18,7 +18,7 @@ Group Order helps family members check whether a shared weekend dinner order mee
 
 2. Commit your changes with a clear message and open a pull request using the template.
 
-3. Wait for a teammate to review and approve your pull request before merging into `main`.
+3. Wait for a teammate to review and approve your pull request and then let them merge into `main`.
 
 ## Team:
 
@@ -26,6 +26,6 @@ Group Order helps family members check whether a shared weekend dinner order mee
 
 - Abdulrahman Alowidi — Software Developer
 
-- Abdulrahman Alowidi — QA Tester
+- Abdullah Zwawi — QA Tester
 
-- Abdullah Zwawi — QA Engineer
+- Abdulrahman Alowidi— QA Engineer
