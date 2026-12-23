@@ -28,4 +28,4 @@ Group Order helps family members check whether a shared weekend dinner order mee
 
 - Abdullah Zwawi — QA Tester
 
-- Abdulrahman Alowidi— QA Engineer
+- Omar Alrashdi — QA Engineer
